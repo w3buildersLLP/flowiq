@@ -84,8 +84,8 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:13
 .mob-menu-btn{display:none;width:30px;height:30px;border-radius:var(--r);background:var(--surface);border:1px solid var(--border);align-items:center;justify-content:center;cursor:pointer;color:var(--text2);flex-shrink:0}
 .mob-menu-btn svg{width:16px;height:16px}
 
-/* ── WORKSPACE ── */
-.workspace{display:flex;flex:1;overflow:hidden;height:calc(100vh - var(--nav-h))}
+/* ── WOSMSPACE ── */
+.woSMspace{display:flex;flex:1;overflow:hidden;height:calc(100vh - var(--nav-h))}
 
 /* ── LEFT PANEL ── */
 .left-panel{width:280px;background:var(--panel);border-right:1px solid var(--border);display:flex;flex-direction:column;overflow:hidden;flex-shrink:0;transition:transform 0.3s}
@@ -145,7 +145,7 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:13
 .center{flex:1;display:flex;flex-direction:column;overflow:hidden;min-width:0}
 .map-area{flex:1;position:relative;min-height:0;overflow:hidden}
 
-/* Leaflet dark skin overrides */
+/* Leaflet daSM skin overrides */
 .leaflet-container{background:#06090f!important}
 .leaflet-tile{filter:brightness(0.55) saturate(0.5) hue-rotate(180deg)}
 .leaflet-control-zoom{border:1px solid var(--border2)!important;border-radius:var(--r)!important;overflow:hidden}
@@ -351,14 +351,14 @@ body{background:var(--bg);color:var(--text);font-family:var(--font);font-size:13
   </div>
 
   <div class="nav-user">
-    <div class="nav-avatar">RK</div>
-    <div class="nav-user-name">Ravi Kumar</div>
+    <div class="nav-avatar">SM</div>
+    <div class="nav-user-name">Syed Mohsin</div>
     <svg width="10" height="10" viewBox="0 0 10 10" fill="none" style="color:var(--text3)"><path d="M3 4l2 2 2-2" stroke="currentColor" stroke-width="1.3" stroke-linecap="round"/></svg>
   </div>
 </nav>
 
-<!-- ═══════════════ WORKSPACE ═══════════════ -->
-<div class="workspace">
+<!-- ═══════════════ WOSMSPACE ═══════════════ -->
+<div class="woSMspace">
 
   <!-- LEFT PANEL (desktop) -->
   <aside class="left-panel" id="leftPanel">
@@ -618,7 +618,7 @@ const PRESETS={
   mg_road_electronic_city:{from:'MG Road',to:'Electronic City',base:50,dist:20,cat:'it',latlngs:[[12.9766,77.6009],[12.9600,77.5979],[12.9300,77.5879],[12.9000,77.5779],[12.8456,77.6603]]},
   hebbal_silk_board:{from:'Hebbal',to:'Silk Board',base:65,dist:25,cat:'cross',latlngs:[[13.0456,77.5972],[13.0256,77.5972],[12.9966,77.6009],[12.9700,77.6100],[12.9176,77.6228]]},
   airport_indiranagar:{from:'Airport (KIAL)',to:'Indiranagar',base:70,dist:35,cat:'airport',latlngs:[[13.1989,77.7068],[13.1200,77.6700],[13.0700,77.6300],[13.0200,77.6100],[12.9784,77.6408]]},
-  hsr_manyata:{from:'HSR Layout',to:'Manyata Tech Park',base:60,dist:24,cat:'it',latlngs:[[12.9116,77.6474],[12.9416,77.6274],[12.9716,77.6174],[13.0016,77.6074],[13.0459,77.6241]]},
+  hsr_manyata:{from:'HSR Layout',to:'Manyata Tech PaSM',base:60,dist:24,cat:'it',latlngs:[[12.9116,77.6474],[12.9416,77.6274],[12.9716,77.6174],[13.0016,77.6074],[13.0459,77.6241]]},
   btm_ecity:{from:'BTM Layout',to:'Electronic City',base:35,dist:12,cat:'it',latlngs:[[12.9165,77.6101],[12.8965,77.6201],[12.8765,77.6401],[12.8556,77.6603]]},
   jp_nagar_whitefield:{from:'JP Nagar',to:'Whitefield',base:75,dist:30,cat:'it',latlngs:[[12.9049,77.5912],[12.9249,77.6112],[12.9449,77.6512],[12.9649,77.6912],[12.9952,77.7245]]},
   marathahalli_ecity:{from:'Marathahalli',to:'Electronic City',base:45,dist:18,cat:'it',latlngs:[[12.9591,77.6969],[12.9391,77.6769],[12.9191,77.6569],[12.8856,77.6503],[12.8456,77.6603]]},
@@ -626,8 +626,8 @@ const PRESETS={
   yelahanka_mg_road:{from:'Yelahanka',to:'MG Road',base:55,dist:22,cat:'cross',latlngs:[[13.1006,77.5963],[13.0606,77.5863],[13.0206,77.5963],[12.9966,77.6009],[12.9766,77.6009]]},
   rajajinagar_marathahalli:{from:'Rajajinagar',to:'Marathahalli',base:60,dist:23,cat:'cross',latlngs:[[12.9915,77.5560],[12.9815,77.5960],[12.9715,77.6360],[12.9591,77.6969]]},
   banashankari_hebbal:{from:'Banashankari',to:'Hebbal',base:70,dist:28,cat:'cross',latlngs:[[12.9252,77.5482],[12.9452,77.5682],[12.9666,77.5872],[12.9966,77.6009],[13.0456,77.5972]]},
-  mg_road_cubbon:{from:'MG Road',to:'Cubbon Park',base:15,dist:3,cat:'city',latlngs:[[12.9766,77.6009],[12.9752,77.5945]]},
-  koramangala_city_market:{from:'Koramangala',to:'City Market',base:40,dist:14,cat:'city',latlngs:[[12.9352,77.6245],[12.9552,77.6045],[12.9652,77.5845],[12.9719,77.5667]]},
+  mg_road_cubbon:{from:'MG Road',to:'Cubbon PaSM',base:15,dist:3,cat:'city',latlngs:[[12.9766,77.6009],[12.9752,77.5945]]},
+  koramangala_city_maSMet:{from:'Koramangala',to:'City MaSMet',base:40,dist:14,cat:'city',latlngs:[[12.9352,77.6245],[12.9552,77.6045],[12.9652,77.5845],[12.9719,77.5667]]},
   jayanagar_commercial_st:{from:'Jayanagar',to:'Commercial Street',base:35,dist:10,cat:'city',latlngs:[[12.9308,77.5836],[12.9508,77.5936],[12.9708,77.6036],[12.9808,77.6136]]},
   indiranagar_vidhana_soudha:{from:'Indiranagar',to:'Vidhana Soudha',base:30,dist:9,cat:'city',latlngs:[[12.9784,77.6408],[12.9784,77.6208],[12.9784,77.5908],[12.9794,77.5708]]},
   airport_ecity:{from:'Airport (KIAL)',to:'Electronic City',base:90,dist:50,cat:'airport',latlngs:[[13.1989,77.7068],[13.1289,77.6768],[13.0589,77.6368],[13.0089,77.6168],[12.9256,77.6328],[12.8456,77.6603]]},
@@ -637,7 +637,7 @@ const PRESETS={
 };
 const PKS=Object.keys(PRESETS);
 let currentKey='koramangala_whitefield', selectedDay='wed', lineMode='24h', mapView='normal';
-let leafletMap=null, routeLayers=[], allRouteLayers=[], markerLayers=[];
+let leafletMap=null, routeLayers=[], allRouteLayers=[], maSMerLayers=[];
 let charts={};
 let notifOpen=false, searchOpen=false;
 
@@ -679,19 +679,19 @@ function initMap(){
   leafletMap=L.map('leafletMap',{zoomControl:false,attributionControl:true}).setView([12.9716,77.5946],12);
   L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png',{attribution:'© OpenStreetMap',maxZoom:18}).addTo(leafletMap);
   L.control.zoom({position:'bottomright'}).addTo(leafletMap);
-  // Add landmark markers
-  const landmarks=[
+  // Add landmaSM maSMers
+  const landmaSMs=[
     {ll:[12.9766,77.6009],name:'MG Road'},{ll:[12.9352,77.6245],name:'Koramangala'},
     {ll:[12.9952,77.7245],name:'Whitefield'},{ll:[12.8456,77.6603],name:'Electronic City'},
     {ll:[13.0456,77.5972],name:'Hebbal'},{ll:[12.9176,77.6228],name:'Silk Board'},
     {ll:[13.1989,77.7068],name:'Airport'},{ll:[12.9784,77.6408],name:'Indiranagar'},
     {ll:[13.0459,77.6241],name:'Manyata'},{ll:[12.9591,77.6969],name:'Marathahalli'},
   ];
-  landmarks.forEach(lm=>{
+  landmaSMs.forEach(lm=>{
     const icon=L.divIcon({className:'',html:`<div style="width:8px;height:8px;border-radius:50%;background:rgba(61,139,255,0.7);border:1.5px solid rgba(61,139,255,0.9);box-shadow:0 0 6px rgba(61,139,255,0.4)"></div>`,iconSize:[8,8],iconAnchor:[4,4]});
-    const m=L.marker(lm.ll,{icon}).addTo(leafletMap);
+    const m=L.maSMer(lm.ll,{icon}).addTo(leafletMap);
     m.bindTooltip(lm.name,{permanent:false,direction:'top',className:'leaflet-tooltip-custom',offset:[0,-4]});
-    markerLayers.push(m);
+    maSMerLayers.push(m);
   });
   // Custom tooltip style
   const style=document.createElement('style');
@@ -715,11 +715,11 @@ function drawActiveRoute(){
   const line=L.polyline(p.latlngs,{color:color,weight:4,opacity:0.9,lineCap:'round',lineJoin:'round',dashArray:mapView==='heat'?null:'8 4'}).addTo(leafletMap);
   routeLayers.push(glow,line);
 
-  // Start/end markers
+  // Start/end maSMers
   const fromIcon=L.divIcon({className:'',html:`<div style="width:12px;height:12px;border-radius:50%;background:#00e5a0;border:2px solid rgba(0,229,160,0.4);box-shadow:0 0 10px #00e5a0"></div>`,iconSize:[12,12],iconAnchor:[6,6]});
   const toIcon=L.divIcon({className:'',html:`<div style="width:12px;height:12px;border-radius:50%;background:#ff3d6b;border:2px solid rgba(255,61,107,0.4);box-shadow:0 0 10px #ff3d6b"></div>`,iconSize:[12,12],iconAnchor:[6,6]});
-  const fm=L.marker(p.latlngs[0],{icon:fromIcon}).addTo(leafletMap);
-  const tm=L.marker(p.latlngs[p.latlngs.length-1],{icon:toIcon}).addTo(leafletMap);
+  const fm=L.maSMer(p.latlngs[0],{icon:fromIcon}).addTo(leafletMap);
+  const tm=L.maSMer(p.latlngs[p.latlngs.length-1],{icon:toIcon}).addTo(leafletMap);
   fm.bindTooltip(`FROM: ${p.from}`,{permanent:false,direction:'top',className:'leaflet-tooltip-custom'});
   tm.bindTooltip(`TO: ${p.to}`,{permanent:false,direction:'top',className:'leaflet-tooltip-custom'});
   routeLayers.push(fm,tm);
